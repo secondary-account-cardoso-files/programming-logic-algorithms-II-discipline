@@ -1,4 +1,4 @@
-# 💡 Lógica de Programação e Algoritmos II - Unitri
+# 💡 Lógica de Programação e Algoritmos II
 
 <div align="center">
 
